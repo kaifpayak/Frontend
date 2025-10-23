@@ -3,7 +3,8 @@ import { useNavigate } from 'react-router-dom';
 import axios from 'axios';
 import './Expenses.css';
 
-const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:5000/api';
+//const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:5000/api'; //
+const API_URL = process.env.REACT_APP_API_URL || 'https://expense-tracker-36d0.onrender.com/api';
 
 const AddExpense = () => {
   const [formData, setFormData] = useState({

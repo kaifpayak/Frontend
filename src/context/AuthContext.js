@@ -3,7 +3,9 @@ import axios from 'axios';
 
 export const AuthContext = createContext();
 
-const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:5000/api';
+//const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:5000/api'; //
+const API_URL = process.env.REACT_APP_API_URL || 'https://expense-tracker-36d0.onrender.com/api';
+
 
 export const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
@@ -40,7 +42,8 @@ export const AuthProvider = ({ children }) => {
 
   const register = async (name, email, password) => {
     try {
-      const { data } = await axios.post(`${API_URL}/auth/register`, {
+      //const { data } = await axios.post(`${API_URL}/auth/register`//
+        const { data } = await axios.post(`${API_URL}/auth/register`, {
         name,
         email,
         password
@@ -59,7 +62,8 @@ export const AuthProvider = ({ children }) => {
 
   const login = async (email, password) => {
     try {
-      const { data } = await axios.post(`${API_URL}/auth/login`, {
+      //const { data } = await axios.post(`${API_URL}/auth/login`//
+       const { data } = await axios.post(`${API_URL}/auth/login`, {
         email,
         password
       });

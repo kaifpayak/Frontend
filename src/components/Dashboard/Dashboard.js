@@ -5,7 +5,8 @@ import { AuthContext } from '../../context/AuthContext';
 import ExpenseList from '../Expenses/ExpenseList';
 import './Dashboard.css';
 
-const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:5000/api';
+//const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:5000/api'; //
+const API_URL = process.env.REACT_APP_API_URL || 'https://expense-tracker-36d0.onrender.com/api';
 
 const Dashboard = () => {
   const [expenses, setExpenses] = useState([]);
